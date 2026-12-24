@@ -52,7 +52,7 @@
     "jest": "^30.5.2",
     "js-yaml": "^4.3.3",
     "prettier": "^3.10.2",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "rollup": "^4.69.3",
     "rollup-plugin-license": "^3.7.2",
     "ts-jest": "^29.4.15",
